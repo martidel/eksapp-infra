@@ -3,3 +3,7 @@
 
 # Los scripts se corren en WSL: siempre con fin de linea LF
 *.sh text eol=lf
+
+# Los reportes y las evidencias son documentación: no cuentan como lenguajes del repo
+reportes/** linguist-documentation
+evidencias/** linguist-documentation
