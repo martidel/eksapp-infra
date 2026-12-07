@@ -1,0 +1,40 @@
+NAME                     INSTALLED  FIXED IN  TYPE  VULNERABILITY        SEVERITY  EPSS         RISK   
+brace-expansion          2.0.2      2.1.4     npm   GHSA-rgw5-rvv9-x895  High      0.6% (51st)  0.5    
+brace-expansion          2.0.2      2.1.3     npm   GHSA-mh99-v99m-4gvg  High      0.6% (50th)  0.5    
+brace-expansion          2.0.2      2.1.6     npm   GHSA-qhr7-859c-m2p7  High      0.5% (42nd)  0.4    
+source-map-js            1.2.1      1.2.2     npm   GHSA-68fv-2mgg-jv7q  High      0.5% (39th)  0.4    
+ip-address               10.1.0     10.3.1    npm   GHSA-mwp4-54f8-5fhr  High      0.5% (40th)  0.4    
+brace-expansion          2.0.2      2.1.5     npm   GHSA-6j4f-fj2g-mc7p  High      0.5% (39th)  0.3    
+picomatch                4.0.3      4.0.4     npm   GHSA-c2c7-rcm5-vvqj  High      0.4% (36th)  0.3    
+devalue                  5.0.0      5.3.2     npm   GHSA-vj54-72f3-p5jv  High      0.4% (31st)  0.3    
+pacote                   19.0.2     21.5.1    npm   GHSA-w4pp-8pjf-rmxw  High      0.3% (28th)  0.3    
+pacote                   20.0.1     21.5.1    npm   GHSA-w4pp-8pjf-rmxw  High      0.3% (28th)  0.3    
+devalue                  5.0.0      5.9.2     npm   GHSA-9rgm-9g3h-6x36  Medium    0.5% (43rd)  0.3    
+brace-expansion          2.0.2      2.0.3     npm   GHSA-f886-m6hf-6m8v  Medium    0.4% (39th)  0.3    
+brace-expansion          2.0.2      2.1.2     npm   GHSA-3jxr-9vmj-r5cp  High      0.4% (30th)  0.3    
+ip-address               10.1.0     10.1.1    npm   GHSA-v2v4-37r5-5v8g  Medium    0.5% (40th)  0.2    
+devalue                  5.0.0      5.6.4     npm   GHSA-cfw5-2vxh-hr84  Medium    0.4% (36th)  0.2    
+brace-expansion          2.0.2      2.1.7     npm   GHSA-q2hr-2g5m-vwhr  Medium    0.4% (37th)  0.2    
+picomatch                4.0.3      4.0.4     npm   GHSA-3v7f-55p6-f55p  Medium    0.4% (36th)  0.2    
+ip-address               10.1.0     10.5.1    npm   GHSA-rpw4-54j3-4h4q  Medium    0.4% (32nd)  0.2    
+ip-address               10.1.0     10.7.1    npm   GHSA-h3mg-xc3c-68pw  Medium    0.4% (32nd)  0.2    
+postcss-selector-parser  7.1.1      7.1.6     npm   GHSA-rj75-hqrm-r3gf  Medium    0.4% (33rd)  0.2    
+ip-address               10.1.0     10.7.1    npm   GHSA-j6r3-76f7-8jcv  Medium    0.4% (31st)  0.2    
+glob                     10.5.0     14.0.2    npm   GHSA-3g3m-2fjr-6pw4  Medium    0.4% (28th)  0.2    
+minimatch                9.0.9      11.0.1    npm   GHSA-g3hv-75wg-m249  Medium    0.3% (22nd)  0.2    
+ip-address               10.1.0     10.7.4    npm   GHSA-rxp7-6hxx-x8q5  Medium    0.3% (24th)  0.2    
+unhead                   1.11.2     2.1.13    npm   GHSA-95h2-gj7x-gx9w  Medium    0.3% (21st)  0.2    
+unhead                   1.11.2     2.1.11    npm   GHSA-g5xx-pwrp-g3fv  Medium    0.3% (19th)  0.1    
+sigstore                 3.1.0      4.1.1     npm   GHSA-52v5-jr5w-gjxr  High      0.2% (6th)   0.1    
+@sigstore/core           2.0.0      3.2.1     npm   GHSA-jfc7-64v2-mr8c  Medium    0.2% (15th)  0.1    
+postcss-selector-parser  7.1.1      7.1.3     npm   GHSA-w9m9-85wc-3x92  Low       0.3% (25th)  0.1    
+unhead                   1.11.2     2.1.11    npm   GHSA-5339-hvwr-7582  Low       0.2% (16th)  < 0.1  
+@vue/server-renderer     3.5.5      3.5.42    npm   GHSA-g2v6-rqmx-r4w6  High      N/A          N/A    
+devalue                  5.0.0      5.9.3     npm   GHSA-mcm9-63f2-9j32  High      N/A          N/A    
+devalue                  5.0.0      5.9.3     npm   GHSA-r9w8-h9r3-54w4  High      N/A          N/A    
+devalue                  5.0.0      5.9.3     npm   GHSA-4q55-j62x-fr9h  Medium    N/A          N/A    
+devalue                  5.0.0      5.9.3     npm   GHSA-hx4r-w6wj-j8fg  Medium    N/A          N/A    
+devalue                  5.0.0      5.6.3     npm   GHSA-33hq-fvwr-56pm  Low       N/A          N/A    
+devalue                  5.0.0      5.6.3     npm   GHSA-8qm3-746x-r74r  Low       N/A          N/A    
+devalue                  5.0.0      5.6.4     npm   GHSA-mwv9-gp5h-frr4  Low       N/A          N/A    
+devalue                  5.0.0      5.9.3     npm   GHSA-wf3x-273g-mvxv  Low       N/A          N/A

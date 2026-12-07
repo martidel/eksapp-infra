@@ -1,0 +1,4 @@
+NAME    INSTALLED  FIXED IN  TYPE  VULNERABILITY        SEVERITY  EPSS         RISK   
+unhead  1.11.2     2.1.13    npm   GHSA-95h2-gj7x-gx9w  Medium    0.3% (21st)  0.2    
+unhead  1.11.2     2.1.11    npm   GHSA-g5xx-pwrp-g3fv  Medium    0.3% (19th)  0.1    
+unhead  1.11.2     2.1.11    npm   GHSA-5339-hvwr-7582  Low       0.2% (16th)  < 0.1

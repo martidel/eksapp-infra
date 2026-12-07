@@ -1,0 +1,45 @@
+Nmap scan report for app.<tu-dominio> (<IP-PUBLICA>)
+Host is up (0.14s latency).
+Other addresses for app.<tu-dominio> (not scanned): <IP-PUBLICA>
+rDNS record for <IP-PUBLICA>: ec2-<IP>.compute-1.amazonaws.com
+Not shown: 998 filtered tcp ports (no-response)
+PORT    STATE SERVICE   VERSION
+80/tcp  open  http      AWS Elastic Load Balancing
+443/tcp open  ssl/https
+1 service unrecognized despite returning data. If you know the service/version, please submit the following fingerprint at https://nmap.org/cgi-bin/submit.cgi?new-service :
+SF-Port443-TCP:V=7.98%T=SSL%I=7%D=10/29%Time=6AE3B841%P=x86_64-pc-linux-gn
+SF:u%r(GetRequest,4000,"HTTP/1\.1\x20200\x20OK\r\nDate:\x20Thu,\x2029\x20O
+SF:ct\x202026\x2021:18:58\x20GMT\r\nContent-Type:\x20text/html;charset=utf
+SF:-8\r\nContent-Length:\x2082599\r\nConnection:\x20close\r\nx-powered-by:
+SF:\x20Nuxt\r\nStrict-Transport-Security:\x20max-age=31536000\r\nX-Content
+SF:-Type-Options:\x20nosniff\r\nX-Frame-Options:\x20DENY\r\n\r\n<!DOCTYPE\
+SF:x20html><html\x20\x20data-capo=\"\"><head><meta\x20charset=\"utf-8\">\n
+SF:<meta\x20name=\"viewport\"\x20content=\"width=device-width,\x20initial-
+SF:scale=1\">\n<style\x20id=\"nuxt-ui-colors\">:root\x20{\n--color-primary
+SF:-50:\x20240\x20253\x20244;\n--color-primary-100:\x20220\x20252\x20231;\
+SF:n--color-primary-200:\x20187\x20247\x20208;\n--color-primary-300:\x2013
+SF:4\x20239\x20172;\n--color-primary-400:\x2074\x20222\x20128;\n--color-pr
+SF:imary-500:\x2034\x20197\x2094;\n--color-primary-600:\x2022\x20163\x2074
+SF:;\n--color-primary-700:\x2021\x20128\x2061;\n--color-primary-800:\x2022
+SF:\x20101\x2052;\n--color-primary-900:\x2020\x2083\x2045;\n--color-primar
+SF:y-950:\x205\x2046\x2022;\n--color-primary-DEFAULT:\x20var\(--color-prim
+SF:ary-500\);\n\n--color-gray-50:\x20249\x20250\x20251;\n--color-gray-100:
+SF:\x20243\x20244\x20246;\n--co")%r(HTTPOptions,4000,"HTTP/1\.1\x20200\x20
+SF:OK\r\nDate:\x20Thu,\x2029\x20Oct\x202026\x2021:18:59\x20GMT\r\nContent-
+SF:Type:\x20text/html;charset=utf-8\r\nContent-Length:\x2082599\r\nConnect
+SF:ion:\x20close\r\nx-powered-by:\x20Nuxt\r\nStrict-Transport-Security:\x2
+SF:0max-age=31536000\r\nX-Content-Type-Options:\x20nosniff\r\nX-Frame-Opti
+SF:ons:\x20DENY\r\n\r\n<!DOCTYPE\x20html><html\x20\x20data-capo=\"\"><head
+SF:><meta\x20charset=\"utf-8\">\n<meta\x20name=\"viewport\"\x20content=\"w
+SF:idth=device-width,\x20initial-scale=1\">\n<style\x20id=\"nuxt-ui-colors
+SF:\">:root\x20{\n--color-primary-50:\x20240\x20253\x20244;\n--color-prima
+SF:ry-100:\x20220\x20252\x20231;\n--color-primary-200:\x20187\x20247\x2020
+SF:8;\n--color-primary-300:\x20134\x20239\x20172;\n--color-primary-400:\x2
+SF:074\x20222\x20128;\n--color-primary-500:\x2034\x20197\x2094;\n--color-p
+SF:rimary-600:\x2022\x20163\x2074;\n--color-primary-700:\x2021\x20128\x206
+SF:1;\n--color-primary-800:\x2022\x20101\x2052;\n--color-primary-900:\x202
+SF:0\x2083\x2045;\n--color-primary-950:\x205\x2046\x2022;\n--color-primary
+SF:-DEFAULT:\x20var\(--color-primary-500\);\n\n--color-gray-50:\x20249\x20
+SF:250\x20251;\n--color-gray-100:\x20243\x20244\x20246;\n--co");
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+Nmap done: 1 IP address (1 host up) scanned in 48.43 seconds

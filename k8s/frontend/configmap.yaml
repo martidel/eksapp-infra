@@ -1,0 +1,8 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: frontend-config
+  namespace: eksapp
+data:
+  NODE_ENV: production
+  NUXT_PUBLIC_API_BASE: ${API_URL}/api

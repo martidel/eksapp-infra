@@ -1,0 +1,5 @@
+NAME               INSTALLED  FIXED IN  TYPE          VULNERABILITY        SEVERITY  EPSS         RISK   
+laravel/framework  v11.57.1   12.68.0   php-composer  GHSA-f9x3-7vq9-cph6  Critical  0.8% (55th)  0.7    
+laravel/framework  v11.57.1   12.69.0   php-composer  GHSA-jh5r-qr3c-85q8  Low       0.3% (18th)  < 0.1  
+laravel/framework  v11.57.1   12.60.0   php-composer  GHSA-5vg9-5847-vvmq  High      N/A          N/A    
+laravel/framework  v11.57.1   12.61.1   php-composer  GHSA-crmm-hgp2-wgrp  Medium    N/A          N/A

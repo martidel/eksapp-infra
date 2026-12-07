@@ -1,0 +1,4 @@
+eksapp/frontend	v1	2026-10-26T20:14:23.295000-03:00
+eksapp/backend	v1	2026-10-26T20:13:11.369000-03:00
+<ACCOUNT_ID>.dkr.ecr.us-east-1.amazonaws.com/eksapp/frontend:v1
+<ACCOUNT_ID>.dkr.ecr.us-east-1.amazonaws.com/eksapp/backend:v1

@@ -1,0 +1,238 @@
+NAME                     INSTALLED  FIXED IN  TYPE  VULNERABILITY        SEVERITY  EPSS          RISK          
+vite                     5.4.5      5.4.16    npm   GHSA-4r4m-qw57-chr8  Medium    65.8% (99th)  54.1   (kev)  
+vite                     5.4.5      5.4.15    npm   GHSA-x574-m823-4x7w  Medium    74.8% (99th)  38.5          
+vite                     5.4.5      5.4.17    npm   GHSA-xcj6-pq6g-qj4x  Medium    40.5% (98th)  20.8          
+axios                    1.7.7      1.16.0    npm   GHSA-hfxv-24rg-xrqf  High      5.4% (92nd)   4.1           
+glob                     10.4.5     10.5.0    npm   GHSA-5j98-mcp5-4vw2  High      3.1% (87th)   2.3           
+lodash                   4.17.21    4.18.0    npm   GHSA-r5fr-rjxr-66jc  High      2.8% (86th)   2.2           
+axios                    1.7.7      1.13.5    npm   GHSA-43fc-jf86-j433  High      2.8% (86th)   2.1           
+form-data                4.0.0      4.0.4     npm   GHSA-fjxv-7rqg-78g4  Critical  1.8% (78th)   1.7           
+rollup                   4.21.3     4.59.0    npm   GHSA-mw96-cpmx-2vgc  High      1.7% (76th)   1.3           
+simple-git               3.26.0     3.32.3    npm   GHSA-r275-fr43-pm7q  Critical  1.3% (71st)   1.3           
+ws                       8.18.0     8.21.0    npm   GHSA-96hv-2xvq-fx4p  High      1.4% (72nd)   1.1           
+lodash                   4.17.21    4.17.23   npm   GHSA-xxjr-mmjv-4gpg  Medium    1.8% (78th)   1.1           
+launch-editor            2.9.1      2.14.2    npm   GHSA-587h-7wmj-h5pm  High      1.3% (71st)   1.0           
+vite                     5.4.5      6.4.4     npm   GHSA-587h-7wmj-h5pm  High      1.3% (71st)   1.0           
+vite                     5.4.5      5.4.18    npm   GHSA-356w-63v5-8wf4  Medium    1.8% (78th)   1.0           
+axios                    1.7.7      1.15.0    npm   GHSA-fvcv-3m26-pcqx  Medium    1.9% (80th)   1.0           
+axios                    1.7.7      1.12.0    npm   GHSA-4hjh-wcwx-xvwj  High      1.2% (67th)   0.9           
+undici                   5.28.4     6.24.0    npm   GHSA-vrm6-8vpv-qv8q  High      1.2% (67th)   0.9           
+axios                    1.7.7      1.16.0    npm   GHSA-35jp-ww65-95wh  High      1.0% (63rd)   0.8           
+koa                      2.15.3     2.15.4    npm   GHSA-593f-38f6-jp5m  Critical  0.8% (57th)   0.8           
+simple-git               3.26.0     3.36.0    npm   GHSA-hffm-xvc3-vprc  High      0.9% (58th)   0.7           
+shell-quote              1.8.1      1.8.4     npm   GHSA-w7jw-789q-3m8p  Critical  0.8% (56th)   0.7           
+flatted                  3.3.1      3.4.2     npm   GHSA-rf6f-7fwh-wjgh  High      0.8% (57th)   0.7           
+nuxt                     3.13.1     3.21.10   npm   GHSA-hxcr-hm88-mpq6  High      0.9% (59th)   0.7           
+vite                     5.4.5      5.4.19    npm   GHSA-859w-5945-r5v3  Medium    1.2% (68th)   0.7           
+undici                   5.28.4     6.24.0    npm   GHSA-v9p9-hfj2-hcw8  High      0.9% (59th)   0.7           
+cross-spawn              7.0.3      7.0.5     npm   GHSA-3xgq-45jj-v275  High      0.9% (58th)   0.7           
+axios                    1.7.7      1.15.1    npm   GHSA-pf86-5x62-jrwf  High      0.9% (58th)   0.6           
+axios                    1.7.7      1.15.0    npm   GHSA-3p68-rc4w-qgx5  Medium    1.2% (67th)   0.6           
+axios                    1.7.7      1.15.2    npm   GHSA-3g43-6gmg-66jw  High      0.9% (58th)   0.6           
+flatted                  3.3.1      3.4.0     npm   GHSA-25h7-pfq9-p65f  High      0.8% (57th)   0.6           
+vite                     5.4.5      5.4.6     npm   GHSA-9cwx-2883-4wfx  Medium    1.1% (65th)   0.6           
+axios                    1.7.7      1.8.2     npm   GHSA-jr5f-v2jv-69x6  High      0.8% (56th)   0.6           
+simple-git               3.26.0     3.32.0    npm   GHSA-jcxm-m3jx-f287  High      0.8% (55th)   0.6           
+undici                   5.28.4     6.27.0    npm   GHSA-vxpw-j846-p89q  High      0.8% (56th)   0.6           
+@nuxt/devtools           1.4.2      3.3.1     npm   GHSA-279x-mwfv-vcqv  Critical  0.6% (50th)   0.6           
+vite                     5.4.5      5.4.21    npm   GHSA-93m4-6634-74q7  Medium    1.1% (64th)   0.6           
+axios                    1.7.7      1.15.2    npm   GHSA-q8qp-cvcw-x6jj  High      0.8% (55th)   0.6           
+nanotar                  0.1.1                npm   GHSA-92fh-27vv-894w  Medium    0.9% (60th)   0.6           
+nuxt                     3.13.1     3.21.10   npm   GHSA-9pgf-384g-p7mv  High      0.7% (54th)   0.6           
+nuxt                     3.13.1     3.21.10   npm   GHSA-9473-5f9j-94wq  High      0.7% (53rd)   0.6           
+rollup                   4.21.3     4.22.4    npm   GHSA-gcx4-mw62-g8wm  High      0.7% (54th)   0.6           
+axios                    1.7.7      1.16.0    npm   GHSA-p92q-9vqr-4j8v  High      0.7% (52nd)   0.5           
+axios                    1.7.7      1.15.1    npm   GHSA-pmwg-cvhr-8vh7  High      0.7% (53rd)   0.5           
+form-data                4.0.0      4.0.6     npm   GHSA-hmw2-7cc7-3qxx  High      0.7% (51st)   0.5           
+vite                     5.4.5      6.4.2     npm   GHSA-4w7w-66w2-5vf9  Medium    0.9% (59th)   0.5           
+h3                       1.12.0     1.15.5    npm   GHSA-mp2g-9vg9-f4cg  High      0.6% (49th)   0.5           
+tar                      6.2.1      7.5.19    npm   GHSA-23hp-3jrh-7fpw  Critical  0.6% (47th)   0.5           
+axios                    1.7.7      1.16.0    npm   GHSA-777c-7fjr-54vf  High      0.7% (51st)   0.5           
+browserslist             4.23.3     4.28.7    npm   GHSA-73wf-gq98-2v4g  High      0.7% (51st)   0.5           
+browserslist             4.23.3     4.28.7    npm   GHSA-c83g-rgw3-j3cx  High      0.7% (51st)   0.5           
+brace-expansion          1.1.11     1.1.18    npm   GHSA-rgw5-rvv9-x895  High      0.6% (50th)   0.5           
+brace-expansion          2.0.1      2.1.4     npm   GHSA-rgw5-rvv9-x895  High      0.6% (50th)   0.5           
+brace-expansion          1.1.11     1.1.17    npm   GHSA-mh99-v99m-4gvg  High      0.6% (50th)   0.5           
+brace-expansion          2.0.1      2.1.3     npm   GHSA-mh99-v99m-4gvg  High      0.6% (50th)   0.5           
+vite                     5.4.5      6.4.4     npm   GHSA-rq7h-c2jc-7f22  Medium    0.9% (58th)   0.5           
+svgo                     3.3.2      3.3.3     npm   GHSA-xpqw-6gx7-v673  High      0.6% (50th)   0.5           
+tar                      6.2.1      7.5.7     npm   GHSA-34x7-hfp2-rc4v  High      0.6% (48th)   0.5           
+axios                    1.7.7      1.15.1    npm   GHSA-62hf-57xw-28j9  Medium    0.8% (55th)   0.5           
+node-forge               1.3.1      1.3.2     npm   GHSA-5gfm-wpxj-wjgq  High      0.6% (47th)   0.5           
+minimatch                3.1.2      3.1.3     npm   GHSA-3ppc-4f35-3m26  High      0.6% (47th)   0.5           
+minimatch                5.1.6      5.1.7     npm   GHSA-3ppc-4f35-3m26  High      0.6% (47th)   0.5           
+minimatch                9.0.5      9.0.6     npm   GHSA-3ppc-4f35-3m26  High      0.6% (47th)   0.5           
+postcss                  8.4.45     8.5.12    npm   GHSA-6g55-p6wh-862q  High      0.6% (48th)   0.5           
+node-forge               1.3.1      1.4.0     npm   GHSA-5m6q-g25r-mvwx  High      0.6% (48th)   0.5           
+undici                   5.28.4     5.28.5    npm   GHSA-c76h-2ccp-4975  Medium    0.8% (55th)   0.5           
+simple-git               3.26.0     4.0.0     npm   GHSA-858h-whjf-mvg5  High      0.6% (47th)   0.4           
+js-yaml                  4.1.0      4.3.0     npm   GHSA-52cp-r559-cp3m  High      0.6% (47th)   0.4           
+h3                       1.12.0     1.15.6    npm   GHSA-22cc-p3c6-wpvm  High      0.6% (47th)   0.4           
+minimatch                3.1.2      3.1.3     npm   GHSA-7r86-cg39-jmmj  High      0.6% (47th)   0.4           
+minimatch                5.1.6      5.1.8     npm   GHSA-7r86-cg39-jmmj  High      0.6% (47th)   0.4           
+minimatch                9.0.5      9.0.7     npm   GHSA-7r86-cg39-jmmj  High      0.6% (47th)   0.4           
+axios                    1.7.7      1.16.0    npm   GHSA-j5f8-grm9-p9fc  High      0.6% (46th)   0.4           
+svgo                     3.3.2      3.3.5     npm   GHSA-w27v-7q3p-w38r  High      0.5% (44th)   0.4           
+js-yaml                  4.1.0      4.3.2     npm   GHSA-2883-xcg3-v3hh  High      0.5% (45th)   0.4           
+launch-editor            2.9.1      2.14.2    npm   GHSA-r825-w8mm-5pxw  Medium    0.7% (53rd)   0.4           
+vite                     5.4.5      6.4.4     npm   GHSA-r825-w8mm-5pxw  Medium    0.7% (53rd)   0.4           
+tar                      6.2.1      7.5.21    npm   GHSA-r292-9mhp-454m  High      0.5% (44th)   0.4           
+postcss                  8.4.45     8.5.18    npm   GHSA-r28c-9q8g-f849  High      0.5% (44th)   0.4           
+node-forge               1.3.1      1.4.0     npm   GHSA-q67f-28xg-22rw  High      0.5% (44th)   0.4           
+minimatch                3.1.2      3.1.4     npm   GHSA-23c5-xmqv-rm74  High      0.5% (44th)   0.4           
+minimatch                5.1.6      5.1.8     npm   GHSA-23c5-xmqv-rm74  High      0.5% (44th)   0.4           
+minimatch                9.0.5      9.0.7     npm   GHSA-23c5-xmqv-rm74  High      0.5% (44th)   0.4           
+vite                     5.4.5      5.4.9     npm   GHSA-c27g-q93r-2cwf  High      0.5% (43rd)   0.4           
+parse-git-config         3.0.0                npm   GHSA-8g77-54rh-46hx  High      0.5% (40th)   0.4           
+@fastify/busboy          2.1.1      3.2.1     npm   GHSA-x8mw-p69m-v3mx  High      0.5% (42nd)   0.4           
+tar                      6.2.1      7.5.10    npm   GHSA-qffp-2rhf-9h96  High      0.5% (40th)   0.4           
+simple-git               3.26.0     4.0.0     npm   GHSA-g4wm-2vf7-vfgr  High      0.5% (40th)   0.4           
+node-forge               1.3.1      1.3.2     npm   GHSA-554w-wpv2-vw27  High      0.4% (38th)   0.4           
+node-forge               1.3.1      1.4.0     npm   GHSA-ppp5-5v6c-4jwp  High      0.5% (41st)   0.4           
+source-map-js            1.2.1      1.2.2     npm   GHSA-68fv-2mgg-jv7q  High      0.5% (39th)   0.4           
+ws                       8.18.0     8.20.1    npm   GHSA-58qx-3vcg-4xpx  Medium    0.7% (54th)   0.4           
+axios                    1.7.7      1.15.2    npm   GHSA-3w6x-2g7m-8v23  Medium    0.6% (48th)   0.3           
+vite                     5.4.5      6.4.3     npm   GHSA-fx2h-pf6j-xcff  Medium    0.6% (47th)   0.3           
+svgo                     3.3.2      3.3.4     npm   GHSA-2p49-hgcm-8545  High      0.4% (37th)   0.3           
+brace-expansion          1.1.11     1.1.19    npm   GHSA-6j4f-fj2g-mc7p  High      0.5% (39th)   0.3           
+brace-expansion          2.0.1      2.1.5     npm   GHSA-6j4f-fj2g-mc7p  High      0.5% (39th)   0.3           
+brace-expansion          1.1.11     1.1.20    npm   GHSA-qhr7-859c-m2p7  High      0.5% (39th)   0.3           
+brace-expansion          2.0.1      2.1.6     npm   GHSA-qhr7-859c-m2p7  High      0.5% (39th)   0.3           
+axios                    1.7.7      1.18.0    npm   GHSA-jqh4-m9w3-8hp9  Medium    0.6% (48th)   0.3           
+tar                      6.2.1      7.5.18    npm   GHSA-8x88-c5mf-7j5w  High      0.4% (37th)   0.3           
+vite                     5.4.5      5.4.6     npm   GHSA-64vr-g452-qvp3  Medium    0.6% (50th)   0.3           
+simple-git               3.26.0     4.0.1     npm   GHSA-x6jw-m9v5-85vh  Critical  0.4% (30th)   0.3           
+tar                      6.2.1      7.5.18    npm   GHSA-w8wr-v893-vjvp  Medium    0.6% (50th)   0.3           
+nuxt                     3.13.1     3.21.7    npm   GHSA-mm7m-92g8-7m47  High      0.4% (34th)   0.3           
+vite                     5.4.5      5.4.20    npm   GHSA-g4jq-h2w9-997c  Low       1.2% (68th)   0.3           
+axios                    1.7.7      1.15.1    npm   GHSA-w9j2-pvgh-6h63  Medium    0.7% (51st)   0.3           
+@babel/helpers           7.25.6     7.26.10   npm   GHSA-968p-4wvh-cqc8  Medium    0.6% (46th)   0.3           
+picomatch                2.3.1      2.3.2     npm   GHSA-c2c7-rcm5-vvqj  High      0.4% (36th)   0.3           
+picomatch                4.0.2      4.0.4     npm   GHSA-c2c7-rcm5-vvqj  High      0.4% (36th)   0.3           
+nanoid                   3.3.7      3.3.8     npm   GHSA-mwcw-c2x4-8c55  Medium    0.7% (51st)   0.3           
+nanoid                   5.0.7      5.0.9     npm   GHSA-mwcw-c2x4-8c55  Medium    0.7% (51st)   0.3           
+colord                   2.9.3      2.9.4     npm   GHSA-2wm5-q62r-hmrv  Medium    0.5% (43rd)   0.3           
+axios                    1.7.7      1.15.1    npm   GHSA-6chq-wfr3-2hj9  High      0.4% (34th)   0.3           
+defu                     6.1.4      6.1.5     npm   GHSA-737v-mqg7-c878  High      0.4% (33rd)   0.3           
+tar                      6.2.1      7.5.3     npm   GHSA-8qq5-rm4j-mr97  High      0.4% (31st)   0.3           
+undici                   5.28.4     6.24.0    npm   GHSA-2mjp-6q6p-2qxm  Medium    0.5% (43rd)   0.3           
+axios                    1.7.7      1.18.0    npm   GHSA-pmv8-rq9r-6j72  Medium    0.5% (44th)   0.3           
+axios                    1.7.7      1.18.0    npm   GHSA-42h9-826w-cgv3  Medium    0.5% (44th)   0.3           
+koa                      2.15.3     2.16.4    npm   GHSA-7gcc-r8m5-44qm  High      0.4% (33rd)   0.3           
+nuxt                     3.13.1     3.16.0    npm   GHSA-jvhm-gjrh-3h93  High      0.4% (33rd)   0.3           
+axios                    1.7.7      1.20.0    npm   GHSA-j8rh-479h-cp32  Medium    0.5% (41st)   0.3           
+devalue                  5.0.0      5.3.2     npm   GHSA-vj54-72f3-p5jv  High      0.4% (30th)   0.3           
+@nuxt/vite-builder       3.13.1     3.15.3    npm   GHSA-2452-6xj8-jh47  Medium    0.5% (45th)   0.3           
+shell-quote              1.8.1      1.9.0     npm   GHSA-395f-4hp3-45gv  High      0.4% (29th)   0.3           
+axios                    1.7.7      1.20.0    npm   GHSA-vh66-26gq-q6x8  Medium    0.5% (40th)   0.3           
+node-forge               1.3.1      1.4.0     npm   GHSA-2328-f5f3-gj25  High      0.4% (29th)   0.3           
+serialize-javascript     6.0.2      7.0.5     npm   GHSA-qj8w-gfj5-8c6v  Medium    0.5% (42nd)   0.3           
+devalue                  5.0.0      5.9.2     npm   GHSA-9rgm-9g3h-6x36  Medium    0.5% (43rd)   0.3           
+brace-expansion          1.1.11     1.1.13    npm   GHSA-f886-m6hf-6m8v  Medium    0.4% (38th)   0.3           
+brace-expansion          2.0.1      2.0.3     npm   GHSA-f886-m6hf-6m8v  Medium    0.4% (38th)   0.3           
+postcss                  8.4.45     8.5.23    npm   GHSA-fxqj-rqcc-2cmp  Medium    0.5% (39th)   0.3           
+brace-expansion          1.1.11     1.1.16    npm   GHSA-3jxr-9vmj-r5cp  High      0.4% (30th)   0.3           
+brace-expansion          2.0.1      2.1.2     npm   GHSA-3jxr-9vmj-r5cp  High      0.4% (30th)   0.3           
+node-forge               1.3.1                npm   GHSA-86w9-cpqp-85rv  High      0.3% (25th)   0.3           
+undici                   5.28.4     6.23.0    npm   GHSA-g9mf-h72j-4rw9  Medium    0.5% (39th)   0.2           
+axios                    1.7.7      1.20.0    npm   GHSA-9fr6-4gfg-395g  Medium    0.4% (35th)   0.2           
+nanoid                   3.3.7      3.3.18    npm   GHSA-2v37-7h3g-55p8  High      0.3% (26th)   0.2           
+nanoid                   5.0.7      5.1.6     npm   GHSA-2v37-7h3g-55p8  High      0.3% (26th)   0.2           
+nanoid                   3.3.7      3.3.16    npm   GHSA-28wg-ghj8-5hjv  High      0.3% (26th)   0.2           
+nanoid                   5.0.7      5.1.16    npm   GHSA-28wg-ghj8-5hjv  High      0.3% (26th)   0.2           
+axios                    1.7.7      1.18.0    npm   GHSA-mmx7-hfxf-jppx  Medium    0.4% (36th)   0.2           
+nuxt                     3.13.1               npm   GHSA-vjh5-4x84-xrqp  Medium    0.4% (36th)   0.2           
+tar                      6.2.1      7.5.8     npm   GHSA-83g3-92jg-28cx  High      0.3% (25th)   0.2           
+svgo                     3.3.2      3.3.5     npm   GHSA-4vpr-x523-8j87  Medium    0.4% (37th)   0.2           
+devalue                  5.0.0      5.6.4     npm   GHSA-cfw5-2vxh-hr84  Medium    0.4% (35th)   0.2           
+launch-editor            2.9.1      2.14.2    npm   GHSA-698v-4r3x-3vcv  Medium    0.4% (35th)   0.2           
+vite                     5.4.5      6.4.4     npm   GHSA-698v-4r3x-3vcv  Medium    0.4% (35th)   0.2           
+nitropack                2.9.7      2.13.4    npm   GHSA-5w89-w975-hf9q  Medium    0.5% (39th)   0.2           
+yaml                     2.5.1      2.8.3     npm   GHSA-48c2-rrv3-qjmp  Medium    0.5% (41st)   0.2           
+nanoid                   3.3.7      3.3.12    npm   GHSA-xwg4-73v4-xw9w  High      0.3% (22nd)   0.2           
+nanoid                   5.0.7      5.1.11    npm   GHSA-xwg4-73v4-xw9w  High      0.3% (22nd)   0.2           
+picomatch                2.3.1      2.3.2     npm   GHSA-3v7f-55p6-f55p  Medium    0.4% (36th)   0.2           
+picomatch                4.0.2      4.0.4     npm   GHSA-3v7f-55p6-f55p  Medium    0.4% (36th)   0.2           
+js-yaml                  4.1.0      4.1.1     npm   GHSA-mh29-5h37-fv8m  Medium    0.4% (36th)   0.2           
+brace-expansion          1.1.11     1.1.21    npm   GHSA-q2hr-2g5m-vwhr  Medium    0.4% (36th)   0.2           
+brace-expansion          2.0.1      2.1.7     npm   GHSA-q2hr-2g5m-vwhr  Medium    0.4% (36th)   0.2           
+tar                      6.2.1      7.5.4     npm   GHSA-r6q2-hw4h-h46w  High      0.3% (18th)   0.2           
+launch-editor            2.9.1      2.14.1    npm   GHSA-v6wh-96g9-6wx3  Medium    0.4% (34th)   0.2           
+vite                     5.4.5      6.4.3     npm   GHSA-v6wh-96g9-6wx3  Medium    0.4% (34th)   0.2           
+js-yaml                  4.1.0      4.2.0     npm   GHSA-h67p-54hq-rp68  Medium    0.4% (35th)   0.2           
+postcss-selector-parser  6.0.10     6.1.5     npm   GHSA-rj75-hqrm-r3gf  Medium    0.4% (32nd)   0.2           
+postcss-selector-parser  6.1.2      6.1.5     npm   GHSA-rj75-hqrm-r3gf  Medium    0.4% (32nd)   0.2           
+tar                      6.2.1      7.5.11    npm   GHSA-9ppj-qmqm-q256  High      0.3% (18th)   0.2           
+nuxt                     3.13.1     3.21.4    npm   GHSA-6gq8-jgmh-3ffp  Medium    0.4% (30th)   0.2           
+lodash                   4.17.21    4.18.0    npm   GHSA-f23m-r3pf-42rh  Medium    0.3% (27th)   0.2           
+nuxt                     3.13.1     3.21.7    npm   GHSA-c9cv-mq2m-ppp3  Medium    0.4% (29th)   0.2           
+axios                    1.7.7      1.15.1    npm   GHSA-m7pr-hjqh-92cm  Medium    0.3% (25th)   0.2           
+node-forge               1.3.1      1.3.2     npm   GHSA-65ch-62r8-g69g  Medium    0.3% (26th)   0.2           
+tar                      6.2.1      7.5.17    npm   GHSA-gvwx-54wh-qm9j  Medium    0.4% (29th)   0.2           
+deepmerge                4.3.1                npm   GHSA-gcqx-w48m-w2h4  Low       0.5% (43rd)   0.2           
+axios                    1.7.7      1.18.0    npm   GHSA-7q8q-rj6j-mhjq  Medium    0.3% (24th)   0.2           
+@fastify/busboy          2.1.1      3.2.2     npm   GHSA-gxm5-99cw-xjw9  Medium    0.3% (25th)   0.2           
+diff                     7.0.0      8.0.3     npm   GHSA-73rr-hh4g-fpgx  Low       0.6% (49th)   0.2           
+undici                   5.28.4     6.29.1    npm   GHSA-9fm3-97px-rjf6  Medium    0.3% (25th)   0.2           
+vite                     5.4.5      5.4.12    npm   GHSA-vg6x-rcgg-rjx6  Medium    0.3% (22nd)   0.2           
+axios                    1.7.7      1.15.1    npm   GHSA-5c9x-8gcm-mpgx  Medium    0.3% (25th)   0.2           
+axios                    1.7.7      1.15.1    npm   GHSA-vf2m-468p-8v99  Medium    0.3% (25th)   0.2           
+axios                    1.7.7      1.16.0    npm   GHSA-898c-q2cr-xwhg  Medium    0.3% (26th)   0.2           
+vite                     5.4.5      5.4.20    npm   GHSA-jqfw-vq24-v9c3  Low       0.6% (48th)   0.2           
+unhead                   1.11.2     2.1.13    npm   GHSA-95h2-gj7x-gx9w  Medium    0.3% (20th)   0.2           
+nuxt                     3.13.1     3.21.10   npm   GHSA-48hr-524c-v5w3  Medium    0.3% (24th)   0.2           
+brace-expansion          1.1.11     1.1.12    npm   GHSA-v6h2-p8h4-qcjw  Low       0.6% (47th)   0.2           
+brace-expansion          2.0.1      2.0.2     npm   GHSA-v6h2-p8h4-qcjw  Low       0.6% (47th)   0.2           
+axios                    1.7.7      1.15.1    npm   GHSA-445q-vr5w-6q77  Medium    0.3% (22nd)   0.2           
+@nuxt/devtools           1.4.2      2.6.4     npm   GHSA-xmq3-q5pm-rp26  Medium    0.3% (16th)   0.2           
+nitropack                2.9.7      2.13.4    npm   GHSA-9phm-9p8f-hw5m  Medium    0.3% (20th)   0.1           
+nuxt                     3.13.1     3.21.7    npm   GHSA-934w-87qh-qr26  Medium    0.3% (21st)   0.1           
+vite                     5.4.5      6.4.4     npm   GHSA-9jrq-w75r-8gcw  Low       0.6% (46th)   0.1           
+undici                   5.28.4     6.28.0    npm   GHSA-8xcm-r25x-g524  Medium    0.3% (21st)   0.1           
+undici                   5.28.4     6.29.1    npm   GHSA-qrxm-fqhp-jwvm  High      0.2% (8th)    0.1           
+undici                   5.28.4     6.27.0    npm   GHSA-p88m-4jfj-68fv  Medium    0.3% (17th)   0.1           
+undici                   5.28.4     6.29.1    npm   GHSA-2m5v-pch6-74hx  High      0.2% (7th)    0.1           
+undici                   5.28.4     6.28.0    npm   GHSA-v3r7-h72x-cjcm  Medium    0.3% (20th)   0.1           
+unhead                   1.11.2     2.1.11    npm   GHSA-g5xx-pwrp-g3fv  Medium    0.3% (18th)   0.1           
+undici                   5.28.4     6.24.0    npm   GHSA-4992-7rv2-5pvq  Medium    0.3% (20th)   0.1           
+koa                      2.15.3     2.16.1    npm   GHSA-x2rg-q646-7m2v  Medium    0.3% (17th)   0.1           
+nuxt                     3.13.1     3.21.6    npm   GHSA-hg3f-28rg-4jxj  Medium    0.2% (13th)   0.1           
+undici                   5.28.4     6.28.0    npm   GHSA-m8rv-5g2x-5cg5  Medium    0.3% (17th)   0.1           
+nuxt                     3.13.1     4.6.2     npm   GHSA-xfq5-w38q-pc2x  Medium    0.2% (12th)   0.1           
+postcss                  8.4.45     8.5.10    npm   GHSA-qx2v-qp2m-jg93  Medium    0.2% (10th)   0.1           
+nuxt                     3.13.1     3.19.0    npm   GHSA-p6jq-8vc4-79f6  Low       0.4% (30th)   0.1           
+axios                    1.7.7      1.15.1    npm   GHSA-xx6v-rp6x-q39c  Medium    0.2% (11th)   0.1           
+nuxt                     3.13.1     4.6.0     npm   GHSA-jjm6-p2m9-9w4x  Low       0.4% (34th)   0.1           
+undici                   5.28.4     6.28.1    npm   GHSA-r53p-7pc4-xj5r  Low       0.3% (23rd)   0.1           
+undici                   5.28.4     5.29.0    npm   GHSA-cxrh-j4jr-qwg3  Low       0.3% (27th)   0.1           
+postcss-selector-parser  6.1.2      6.1.3     npm   GHSA-w9m9-85wc-3x92  Low       0.3% (25th)   0.1           
+tar                      6.2.1      7.5.16    npm   GHSA-vmf3-w455-68vh  Medium    0.2% (4th)    < 0.1         
+nuxt                     3.13.1     3.21.6    npm   GHSA-fx6j-w5w5-h468  Medium    0.2% (7th)    < 0.1         
+nuxt                     3.13.1     3.21.7    npm   GHSA-m3q2-p4fw-w38m  Low       0.3% (27th)   < 0.1         
+koa                      2.15.3     2.16.2    npm   GHSA-jgmv-j7ww-jx2x  Low       0.3% (20th)   < 0.1         
+undici                   5.28.4     6.27.0    npm   GHSA-g8m3-5g58-fq7m  Low       0.2% (14th)   < 0.1         
+serialize-javascript     6.0.2      7.1.3     npm   GHSA-m5mm-p8h7-m29v  Low       0.3% (23rd)   < 0.1         
+undici                   5.28.4     6.27.0    npm   GHSA-35p6-xmwp-9g52  Low       0.2% (12th)   < 0.1         
+axios                    1.7.7      1.15.1    npm   GHSA-xhjh-pmcv-23jw  Low       0.2% (12th)   < 0.1         
+unhead                   1.11.2     2.1.11    npm   GHSA-5339-hvwr-7582  Low       0.2% (15th)   < 0.1         
+@babel/core              7.25.2     7.29.6    npm   GHSA-4x5r-pxfx-6jf8  Low       0.2% (4th)    < 0.1         
+nuxt                     3.13.1     3.21.6    npm   GHSA-g8wj-3cr3-6w7v  Low       < 0.1% (0th)  < 0.1         
+@vue/server-renderer     3.5.5      3.5.42    npm   GHSA-g2v6-rqmx-r4w6  High      N/A           N/A           
+devalue                  5.0.0      5.9.3     npm   GHSA-mcm9-63f2-9j32  High      N/A           N/A           
+devalue                  5.0.0      5.9.3     npm   GHSA-r9w8-h9r3-54w4  High      N/A           N/A           
+js-yaml                  4.1.0      4.3.1     npm   GHSA-5p4m-2wfm-xmqj  High      N/A           N/A           
+serialize-javascript     6.0.2      7.0.3     npm   GHSA-5c6j-r48x-rmvq  High      N/A           N/A           
+@nuxt/ui                 2.18.4     4.8.1     npm   GHSA-gj2h-2fpw-fhv9  Medium    N/A           N/A           
+devalue                  5.0.0      5.9.3     npm   GHSA-4q55-j62x-fr9h  Medium    N/A           N/A           
+devalue                  5.0.0      5.9.3     npm   GHSA-hx4r-w6wj-j8fg  Medium    N/A           N/A           
+esbuild                  0.20.2     0.25.0    npm   GHSA-67mh-4wv8-2f99  Medium    N/A           N/A           
+esbuild                  0.21.5     0.25.0    npm   GHSA-67mh-4wv8-2f99  Medium    N/A           N/A           
+esbuild                  0.23.1     0.25.0    npm   GHSA-67mh-4wv8-2f99  Medium    N/A           N/A           
+follow-redirects         1.15.9     1.16.0    npm   GHSA-r4q5-vmmm-2653  Medium    N/A           N/A           
+h3                       1.12.0     1.15.9    npm   GHSA-4hxc-9384-m385  Medium    N/A           N/A           
+h3                       1.12.0     1.15.9    npm   GHSA-72gr-qfp7-vwhw  Medium    N/A           N/A           
+h3                       1.12.0     1.15.6    npm   GHSA-wr4h-v87w-p3r7  Medium    N/A           N/A           
+devalue                  5.0.0      5.6.3     npm   GHSA-33hq-fvwr-56pm  Low       N/A           N/A           
+devalue                  5.0.0      5.6.3     npm   GHSA-8qm3-746x-r74r  Low       N/A           N/A           
+devalue                  5.0.0      5.6.4     npm   GHSA-mwv9-gp5h-frr4  Low       N/A           N/A           
+devalue                  5.0.0      5.9.3     npm   GHSA-wf3x-273g-mvxv  Low       N/A           N/A

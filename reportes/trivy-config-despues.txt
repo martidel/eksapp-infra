@@ -1,0 +1,373 @@
+
+Report Summary
+
+┌─────────────────────────────────┬────────────┬───────────────────┐
+│             Target              │    Type    │ Misconfigurations │
+├─────────────────────────────────┼────────────┼───────────────────┤
+│ backend/dockerfile              │ dockerfile │         0         │
+├─────────────────────────────────┼────────────┼───────────────────┤
+│ frontend/dockerfile             │ dockerfile │         0         │
+├─────────────────────────────────┼────────────┼───────────────────┤
+│ k8s/backend/configmap.yaml      │ kubernetes │         0         │
+├─────────────────────────────────┼────────────┼───────────────────┤
+│ k8s/backend/deployment.yaml     │ kubernetes │         4         │
+├─────────────────────────────────┼────────────┼───────────────────┤
+│ k8s/backend/migrate-job.yaml    │ kubernetes │         4         │
+├─────────────────────────────────┼────────────┼───────────────────┤
+│ k8s/backend/secret.example.yaml │ kubernetes │         0         │
+├─────────────────────────────────┼────────────┼───────────────────┤
+│ k8s/backend/service.yaml        │ kubernetes │         0         │
+├─────────────────────────────────┼────────────┼───────────────────┤
+│ k8s/frontend/configmap.yaml     │ kubernetes │         0         │
+├─────────────────────────────────┼────────────┼───────────────────┤
+│ k8s/frontend/deployment.yaml    │ kubernetes │         4         │
+├─────────────────────────────────┼────────────┼───────────────────┤
+│ k8s/frontend/service.yaml       │ kubernetes │         0         │
+├─────────────────────────────────┼────────────┼───────────────────┤
+│ k8s/namespace.yaml              │ kubernetes │         0         │
+├─────────────────────────────────┼────────────┼───────────────────┤
+│ k8s/tools/psql.yaml             │ kubernetes │         3         │
+└─────────────────────────────────┴────────────┴───────────────────┘
+Legend:
+- '-': Not scanned
+- '0': Clean (no security findings detected)
+
+
+k8s/backend/deployment.yaml (kubernetes)
+========================================
+Tests: 101 (SUCCESSES: 97, FAILURES: 4)
+Failures: 4 (UNKNOWN: 0, LOW: 2, MEDIUM: 1, HIGH: 1, CRITICAL: 0)
+
+KSV-0014 (HIGH): Container 'backend' of Deployment 'backend' should set 'securityContext.readOnlyRootFilesystem' to true
+════════════════════════════════════════
+An immutable root file system prevents applications from writing to their local disk. This can limit intrusions, as attackers will not be able to tamper with the file system or write foreign executables to disk.
+
+See https://avd.aquasec.com/misconfig/ksv-0014
+────────────────────────────────────────
+ k8s/backend/deployment.yaml:34-62
+────────────────────────────────────────
+  34 ┌         - name: backend
+  35 │           image: ${ECR}/eksapp/backend:${TAG}
+  36 │           ports:
+  37 │             - name: http
+  38 │               containerPort: 8080
+  39 │           envFrom:
+  40 │             - configMapRef:
+  41 │                 name: backend-config
+  42 └             - secretRef:
+  ..   
+────────────────────────────────────────
+
+
+KSV-0020 (LOW): Container 'backend' of Deployment 'backend' should set 'securityContext.runAsUser' > 10000
+════════════════════════════════════════
+Force the container to run with user ID > 10000 to avoid conflicts with the host’s user table.
+
+See https://avd.aquasec.com/misconfig/ksv-0020
+────────────────────────────────────────
+ k8s/backend/deployment.yaml:34-62
+────────────────────────────────────────
+  34 ┌         - name: backend
+  35 │           image: ${ECR}/eksapp/backend:${TAG}
+  36 │           ports:
+  37 │             - name: http
+  38 │               containerPort: 8080
+  39 │           envFrom:
+  40 │             - configMapRef:
+  41 │                 name: backend-config
+  42 └             - secretRef:
+  ..   
+────────────────────────────────────────
+
+
+KSV-0021 (LOW): Container 'backend' of Deployment 'backend' should set 'securityContext.runAsGroup' > 10000
+════════════════════════════════════════
+Force the container to run with group ID > 10000 to avoid conflicts with the host’s user table.
+
+See https://avd.aquasec.com/misconfig/ksv-0021
+────────────────────────────────────────
+ k8s/backend/deployment.yaml:34-62
+────────────────────────────────────────
+  34 ┌         - name: backend
+  35 │           image: ${ECR}/eksapp/backend:${TAG}
+  36 │           ports:
+  37 │             - name: http
+  38 │               containerPort: 8080
+  39 │           envFrom:
+  40 │             - configMapRef:
+  41 │                 name: backend-config
+  42 └             - secretRef:
+  ..   
+────────────────────────────────────────
+
+
+KSV-0125 (MEDIUM): Container backend in deployment backend (namespace: eksapp) uses an image from an untrusted registry.
+════════════════════════════════════════
+Ensure that all containers use images only from trusted registry domains.
+
+See https://avd.aquasec.com/misconfig/ksv-0125
+────────────────────────────────────────
+ k8s/backend/deployment.yaml:34-62
+────────────────────────────────────────
+  34 ┌         - name: backend
+  35 │           image: ${ECR}/eksapp/backend:${TAG}
+  36 │           ports:
+  37 │             - name: http
+  38 │               containerPort: 8080
+  39 │           envFrom:
+  40 │             - configMapRef:
+  41 │                 name: backend-config
+  42 └             - secretRef:
+  ..   
+────────────────────────────────────────
+
+
+
+k8s/backend/migrate-job.yaml (kubernetes)
+=========================================
+Tests: 101 (SUCCESSES: 97, FAILURES: 4)
+Failures: 4 (UNKNOWN: 0, LOW: 2, MEDIUM: 1, HIGH: 1, CRITICAL: 0)
+
+KSV-0014 (HIGH): Container 'migrate' of Job 'migrate' should set 'securityContext.readOnlyRootFilesystem' to true
+════════════════════════════════════════
+An immutable root file system prevents applications from writing to their local disk. This can limit intrusions, as attackers will not be able to tamper with the file system or write foreign executables to disk.
+
+See https://avd.aquasec.com/misconfig/ksv-0014
+────────────────────────────────────────
+ k8s/backend/migrate-job.yaml:20-34
+────────────────────────────────────────
+  20 ┌         - name: migrate
+  21 │           image: ${ECR}/eksapp/backend:${TAG}
+  22 │           command: ["php", "artisan", "migrate", "--force"]
+  23 │           envFrom:
+  24 │             - configMapRef:
+  25 │                 name: backend-config
+  26 │             - secretRef:
+  27 │                 name: backend-secrets
+  28 └           securityContext:
+  ..   
+────────────────────────────────────────
+
+
+KSV-0020 (LOW): Container 'migrate' of Job 'migrate' should set 'securityContext.runAsUser' > 10000
+════════════════════════════════════════
+Force the container to run with user ID > 10000 to avoid conflicts with the host’s user table.
+
+See https://avd.aquasec.com/misconfig/ksv-0020
+────────────────────────────────────────
+ k8s/backend/migrate-job.yaml:20-34
+────────────────────────────────────────
+  20 ┌         - name: migrate
+  21 │           image: ${ECR}/eksapp/backend:${TAG}
+  22 │           command: ["php", "artisan", "migrate", "--force"]
+  23 │           envFrom:
+  24 │             - configMapRef:
+  25 │                 name: backend-config
+  26 │             - secretRef:
+  27 │                 name: backend-secrets
+  28 └           securityContext:
+  ..   
+────────────────────────────────────────
+
+
+KSV-0021 (LOW): Container 'migrate' of Job 'migrate' should set 'securityContext.runAsGroup' > 10000
+════════════════════════════════════════
+Force the container to run with group ID > 10000 to avoid conflicts with the host’s user table.
+
+See https://avd.aquasec.com/misconfig/ksv-0021
+────────────────────────────────────────
+ k8s/backend/migrate-job.yaml:20-34
+────────────────────────────────────────
+  20 ┌         - name: migrate
+  21 │           image: ${ECR}/eksapp/backend:${TAG}
+  22 │           command: ["php", "artisan", "migrate", "--force"]
+  23 │           envFrom:
+  24 │             - configMapRef:
+  25 │                 name: backend-config
+  26 │             - secretRef:
+  27 │                 name: backend-secrets
+  28 └           securityContext:
+  ..   
+────────────────────────────────────────
+
+
+KSV-0125 (MEDIUM): Container migrate in job migrate (namespace: eksapp) uses an image from an untrusted registry.
+════════════════════════════════════════
+Ensure that all containers use images only from trusted registry domains.
+
+See https://avd.aquasec.com/misconfig/ksv-0125
+────────────────────────────────────────
+ k8s/backend/migrate-job.yaml:20-34
+────────────────────────────────────────
+  20 ┌         - name: migrate
+  21 │           image: ${ECR}/eksapp/backend:${TAG}
+  22 │           command: ["php", "artisan", "migrate", "--force"]
+  23 │           envFrom:
+  24 │             - configMapRef:
+  25 │                 name: backend-config
+  26 │             - secretRef:
+  27 │                 name: backend-secrets
+  28 └           securityContext:
+  ..   
+────────────────────────────────────────
+
+
+
+k8s/frontend/deployment.yaml (kubernetes)
+=========================================
+Tests: 101 (SUCCESSES: 97, FAILURES: 4)
+Failures: 4 (UNKNOWN: 0, LOW: 2, MEDIUM: 1, HIGH: 1, CRITICAL: 0)
+
+KSV-0014 (HIGH): Container 'frontend' of Deployment 'frontend' should set 'securityContext.readOnlyRootFilesystem' to true
+════════════════════════════════════════
+An immutable root file system prevents applications from writing to their local disk. This can limit intrusions, as attackers will not be able to tamper with the file system or write foreign executables to disk.
+
+See https://avd.aquasec.com/misconfig/ksv-0014
+────────────────────────────────────────
+ k8s/frontend/deployment.yaml:34-56
+────────────────────────────────────────
+  34 ┌         - name: frontend
+  35 │           image: ${ECR}/eksapp/frontend:${TAG}
+  36 │           ports:
+  37 │             - name: http
+  38 │               containerPort: 3000
+  39 │           envFrom:
+  40 │             - configMapRef:
+  41 │                 name: frontend-config
+  42 └           securityContext:
+  ..   
+────────────────────────────────────────
+
+
+KSV-0020 (LOW): Container 'frontend' of Deployment 'frontend' should set 'securityContext.runAsUser' > 10000
+════════════════════════════════════════
+Force the container to run with user ID > 10000 to avoid conflicts with the host’s user table.
+
+See https://avd.aquasec.com/misconfig/ksv-0020
+────────────────────────────────────────
+ k8s/frontend/deployment.yaml:34-56
+────────────────────────────────────────
+  34 ┌         - name: frontend
+  35 │           image: ${ECR}/eksapp/frontend:${TAG}
+  36 │           ports:
+  37 │             - name: http
+  38 │               containerPort: 3000
+  39 │           envFrom:
+  40 │             - configMapRef:
+  41 │                 name: frontend-config
+  42 └           securityContext:
+  ..   
+────────────────────────────────────────
+
+
+KSV-0021 (LOW): Container 'frontend' of Deployment 'frontend' should set 'securityContext.runAsGroup' > 10000
+════════════════════════════════════════
+Force the container to run with group ID > 10000 to avoid conflicts with the host’s user table.
+
+See https://avd.aquasec.com/misconfig/ksv-0021
+────────────────────────────────────────
+ k8s/frontend/deployment.yaml:34-56
+────────────────────────────────────────
+  34 ┌         - name: frontend
+  35 │           image: ${ECR}/eksapp/frontend:${TAG}
+  36 │           ports:
+  37 │             - name: http
+  38 │               containerPort: 3000
+  39 │           envFrom:
+  40 │             - configMapRef:
+  41 │                 name: frontend-config
+  42 └           securityContext:
+  ..   
+────────────────────────────────────────
+
+
+KSV-0125 (MEDIUM): Container frontend in deployment frontend (namespace: eksapp) uses an image from an untrusted registry.
+════════════════════════════════════════
+Ensure that all containers use images only from trusted registry domains.
+
+See https://avd.aquasec.com/misconfig/ksv-0125
+────────────────────────────────────────
+ k8s/frontend/deployment.yaml:34-56
+────────────────────────────────────────
+  34 ┌         - name: frontend
+  35 │           image: ${ECR}/eksapp/frontend:${TAG}
+  36 │           ports:
+  37 │             - name: http
+  38 │               containerPort: 3000
+  39 │           envFrom:
+  40 │             - configMapRef:
+  41 │                 name: frontend-config
+  42 └           securityContext:
+  ..   
+────────────────────────────────────────
+
+
+
+k8s/tools/psql.yaml (kubernetes)
+================================
+Tests: 101 (SUCCESSES: 98, FAILURES: 3)
+Failures: 3 (UNKNOWN: 0, LOW: 2, MEDIUM: 0, HIGH: 1, CRITICAL: 0)
+
+KSV-0014 (HIGH): Container 'psql' of Pod 'psql' should set 'securityContext.readOnlyRootFilesystem' to true
+════════════════════════════════════════
+An immutable root file system prevents applications from writing to their local disk. This can limit intrusions, as attackers will not be able to tamper with the file system or write foreign executables to disk.
+
+See https://avd.aquasec.com/misconfig/ksv-0014
+────────────────────────────────────────
+ k8s/tools/psql.yaml:16-36
+────────────────────────────────────────
+  16 ┌     - name: psql
+  17 │       image: postgres:16-alpine
+  18 │       command: ["sleep", "3600"]
+  19 │       env:
+  20 │         - name: PGHOST
+  21 │           valueFrom: { secretKeyRef: { name: backend-secrets, key: DB_HOST } }
+  22 │         - name: PGUSER
+  23 │           valueFrom: { secretKeyRef: { name: backend-secrets, key: DB_USERNAME } }
+  24 └         - name: PGPASSWORD
+  ..   
+────────────────────────────────────────
+
+
+KSV-0020 (LOW): Container 'psql' of Pod 'psql' should set 'securityContext.runAsUser' > 10000
+════════════════════════════════════════
+Force the container to run with user ID > 10000 to avoid conflicts with the host’s user table.
+
+See https://avd.aquasec.com/misconfig/ksv-0020
+────────────────────────────────────────
+ k8s/tools/psql.yaml:16-36
+────────────────────────────────────────
+  16 ┌     - name: psql
+  17 │       image: postgres:16-alpine
+  18 │       command: ["sleep", "3600"]
+  19 │       env:
+  20 │         - name: PGHOST
+  21 │           valueFrom: { secretKeyRef: { name: backend-secrets, key: DB_HOST } }
+  22 │         - name: PGUSER
+  23 │           valueFrom: { secretKeyRef: { name: backend-secrets, key: DB_USERNAME } }
+  24 └         - name: PGPASSWORD
+  ..   
+────────────────────────────────────────
+
+
+KSV-0021 (LOW): Container 'psql' of Pod 'psql' should set 'securityContext.runAsGroup' > 10000
+════════════════════════════════════════
+Force the container to run with group ID > 10000 to avoid conflicts with the host’s user table.
+
+See https://avd.aquasec.com/misconfig/ksv-0021
+────────────────────────────────────────
+ k8s/tools/psql.yaml:16-36
+────────────────────────────────────────
+  16 ┌     - name: psql
+  17 │       image: postgres:16-alpine
+  18 │       command: ["sleep", "3600"]
+  19 │       env:
+  20 │         - name: PGHOST
+  21 │           valueFrom: { secretKeyRef: { name: backend-secrets, key: DB_HOST } }
+  22 │         - name: PGUSER
+  23 │           valueFrom: { secretKeyRef: { name: backend-secrets, key: DB_USERNAME } }
+  24 └         - name: PGPASSWORD
+  ..   
+────────────────────────────────────────
+
+

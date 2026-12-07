@@ -1,0 +1,5 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+
+# Los scripts se corren en WSL: siempre con fin de linea LF
+*.sh text eol=lf

@@ -1,0 +1,6 @@
+Nmap scan report for eksapp-db.<ID-RDS>.us-east-1.rds.amazonaws.com (172.31.25.232)
+Host is up.
+rDNS record for 172.31.25.232: 172.31.25.232
+PORT     STATE    SERVICE
+5432/tcp filtered postgresql
+Nmap done: 1 IP address (1 host up) scanned in 2.52 seconds

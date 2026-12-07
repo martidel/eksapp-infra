@@ -1,0 +1,49 @@
+NAME                       INSTALLED  FIXED IN  TYPE          VULNERABILITY        SEVERITY  EPSS          RISK   
+laravel/framework          v11.25.0   11.31.0   php-composer  GHSA-gv7v-rgg6-548h  High      44.8% (98th)  36.3   
+symfony/http-foundation    v7.1.5     7.3.7     php-composer  GHSA-3rg7-wf37-54rm  High      1.4% (72nd)   1.0    
+league/commonmark          2.5.3      2.9.0     php-composer  GHSA-2q4p-g7hv-5rgv  High      0.6% (49th)   0.5    
+laravel/framework          v11.25.0   11.44.1   php-composer  GHSA-78fx-h6xr-vch4  Medium    0.7% (54th)   0.4    
+symfony/mime               v7.1.5     7.4.12    php-composer  GHSA-qpmx-3rfj-7rhv  High      0.6% (47th)   0.4    
+nesbot/carbon              3.8.0      3.8.4     php-composer  GHSA-j3f9-p6hm-5w6q  Medium    0.8% (54th)   0.4    
+symfony/process            v7.1.5     7.1.7     php-composer  GHSA-qq5c-677p-737q  High      0.4% (35th)   0.3    
+symfony/http-foundation    v7.1.5     7.4.13    php-composer  GHSA-38cx-cq6f-5755  Medium    0.6% (46th)   0.3    
+symfony/mailer             v7.1.5     7.4.12    php-composer  GHSA-xx3c-qf5g-hc39  Medium    0.5% (43rd)   0.3    
+laravel/framework          v11.25.0   11.36.0   php-composer  GHSA-546h-56qp-8jmw  Medium    0.6% (47th)   0.3    
+guzzlehttp/guzzle          7.9.2      7.15.2    php-composer  GHSA-v5mv-p594-2x33  High      0.4% (29th)   0.3    
+laravel/framework          v11.25.0   11.36.0   php-composer  GHSA-83wp-f5c3-hqqr  Medium    0.5% (44th)   0.3    
+league/commonmark          2.5.3      2.7.0     php-composer  GHSA-3527-qv2q-pfvx  Medium    0.4% (30th)   0.2    
+guzzlehttp/guzzle          7.9.2      7.15.1    php-composer  GHSA-f283-ghqc-fg79  Medium    0.4% (34th)   0.2    
+symfony/routing            v7.1.4     7.4.13    php-composer  GHSA-h5x3-xfc9-m39h  Medium    0.3% (27th)   0.2    
+guzzlehttp/guzzle          7.9.2      7.15.1    php-composer  GHSA-h95v-h523-3mw8  Medium    0.4% (29th)   0.2    
+guzzlehttp/guzzle          7.9.2      7.15.1    php-composer  GHSA-wm3w-8rrp-j577  Medium    0.4% (29th)   0.2    
+league/commonmark          2.5.3      2.9.0     php-composer  GHSA-29pj-957v-52mc  Medium    0.4% (27th)   0.2    
+symfony/mime               v7.1.5     7.4.12    php-composer  GHSA-vqc8-7275-q272  Medium    0.4% (31st)   0.2    
+guzzlehttp/guzzle          7.9.2      7.14.2    php-composer  GHSA-94pj-82f3-465w  Medium    0.4% (29th)   0.2    
+psy/psysh                  v0.12.4    0.12.19   php-composer  GHSA-4486-gxhx-5mg7  Medium    0.3% (24th)   0.2    
+league/commonmark          2.5.3      2.8.2     php-composer  GHSA-hh8v-hgvp-g3f5  Medium    0.3% (24th)   0.2    
+symfony/routing            v7.1.4     7.4.12    php-composer  GHSA-72xp-p242-47p9  Medium    0.3% (27th)   0.2    
+symfony/http-foundation    v7.1.5     7.1.7     php-composer  GHSA-mrqx-rp3w-jpjp  Low       0.6% (47th)   0.2    
+guzzlehttp/psr7            2.7.0      2.10.2    php-composer  GHSA-34xg-wgjx-8xph  Medium    0.3% (22nd)   0.2    
+guzzlehttp/psr7            2.7.0      2.10.2    php-composer  GHSA-hq7v-mx3g-29hw  Medium    0.3% (22nd)   0.2    
+symfony/polyfill-intl-idn  v1.31.0    1.38.1    php-composer  GHSA-2xf4-cg6j-vhgq  Low       0.5% (44th)   0.2    
+guzzlehttp/psr7            2.7.0      2.12.3    php-composer  GHSA-c2w2-prh8-qm98  Medium    0.3% (23rd)   0.1    
+league/commonmark          2.5.3      2.8.1     php-composer  GHSA-4v6x-c7xx-hw9f  Medium    0.2% (15th)   0.1    
+guzzlehttp/guzzle          7.9.2      7.15.2    php-composer  GHSA-f7vp-7xgx-4w4r  Medium    0.2% (9th)    0.1    
+guzzlehttp/guzzle          7.9.2      7.12.1    php-composer  GHSA-cwxw-98qj-8qjx  Medium    0.2% (10th)   0.1    
+guzzlehttp/psr7            2.7.0      2.12.1    php-composer  GHSA-vm85-hxw5-5432  Medium    0.2% (12th)   0.1    
+league/flysystem           3.28.0     3.35.3    php-composer  GHSA-cxf4-7mrp-vvpr  Low       0.3% (25th)   0.1    
+guzzlehttp/guzzle          7.9.2      7.12.3    php-composer  GHSA-g446-98w2-8p5w  Medium    0.2% (5th)    < 0.1  
+guzzlehttp/guzzle          7.9.2      7.12.1    php-composer  GHSA-wpwq-4j6v-78m3  Medium    0.1% (3rd)    < 0.1  
+laravel/framework          v11.25.0   12.69.0   php-composer  GHSA-jh5r-qr3c-85q8  Low       0.2% (9th)    < 0.1  
+laravel/framework          v11.25.0   12.60.0   php-composer  GHSA-5vg9-5847-vvmq  High      N/A           N/A    
+league/commonmark          2.5.3      2.10.2    php-composer  GHSA-3q6v-r5mr-hxv8  High      N/A           N/A    
+league/commonmark          2.5.3      2.10.0    php-composer  GHSA-8rr7-cvq3-gmfh  High      N/A           N/A    
+league/commonmark          2.5.3      2.6.0     php-composer  GHSA-c2pc-g5qf-rfrf  High      N/A           N/A    
+league/commonmark          2.5.3      2.9.0     php-composer  GHSA-g2gp-3wwq-f4ph  High      N/A           N/A    
+league/commonmark          2.5.3      2.9.1     php-composer  GHSA-j8pm-gj4c-rq4x  High      N/A           N/A    
+league/commonmark          2.5.3      2.9.0     php-composer  GHSA-jfm3-95jq-q3rf  High      N/A           N/A    
+league/commonmark          2.5.3      2.9.1     php-composer  GHSA-jjv6-8j6v-6j52  High      N/A           N/A    
+league/commonmark          2.5.3      2.9.0     php-composer  GHSA-mh25-x5hq-wrqp  High      N/A           N/A    
+laravel/framework          v11.25.0   12.61.1   php-composer  GHSA-crmm-hgp2-wgrp  Medium    N/A           N/A    
+league/commonmark          2.5.3      2.10.2    php-composer  GHSA-97jj-33gv-5xf9  Medium    N/A           N/A    
+league/commonmark          2.5.3      2.9.0     php-composer  GHSA-mj63-m3rc-8ppr  Medium    N/A           N/A

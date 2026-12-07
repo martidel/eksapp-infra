@@ -1,0 +1,11 @@
+internal	network	active
+Server:		10.255.255.254
+Address:	10.255.255.254#53
+
+Non-authoritative answer:
+Name:	<ID-ELB>.elb.us-east-1.amazonaws.com
+Address: 172.31.30.148
+Name:	<ID-ELB>.elb.us-east-1.amazonaws.com
+Address: 172.31.82.71
+
+no accesible desde Internet

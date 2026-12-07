@@ -1,0 +1,4 @@
+npm warn audit request to https://registry.npmjs.org/-/npm/v1/security/audits/quick failed, reason: 
+undefined
+npm error audit endpoint returned an error
+npm error A complete log of this run can be found in: /tmp/npm-cache/_logs/2026-10-29T21_45_49_815Z-debug-0.log

@@ -1,0 +1,5 @@
+HTTP/2 204 
+access-control-allow-origin: https://app.<tu-dominio>
+access-control-allow-methods: POST
+access-control-allow-headers: content-type, x-requested-with, authorization, accept, origin
+access-control-max-age: 0

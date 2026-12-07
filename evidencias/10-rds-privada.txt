@@ -1,0 +1,17 @@
+False	eksapp-db.<ID-RDS>.us-east-1.rds.amazonaws.com
+[
+    {
+        "IpProtocol": "tcp",
+        "FromPort": 5432,
+        "ToPort": 5432,
+        "UserIdGroupPairs": [
+            {
+                "UserId": "<ACCOUNT_ID>",
+                "GroupId": "sg-04605004dbe61db2c"
+            }
+        ],
+        "IpRanges": [],
+        "Ipv6Ranges": [],
+        "PrefixListIds": []
+    }
+]

@@ -1,0 +1,2 @@
+{"message":"Nota creada exitosamente","data":{"data":"1' OR '1'='1","updated_at":"2026-10-29T21:19:26.000000Z","created_at":"2026-10-29T21:19:26.000000Z","id":5}}
+HTTP 201
